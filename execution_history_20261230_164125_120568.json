@@ -1,0 +1,79 @@
+{
+    "metrics": {
+        "Connected Servers": 2,
+        "Available Tools": 10,
+        "Total Requests": 9,
+        "Successful Requests": 9,
+        "Failed Requests": 0,
+        "Success Rate (%)": 100.0,
+        "Average Latency (ms)": 7.587,
+        "P95 Latency (ms)": 9.603,
+        "Minimum Latency (ms)": 5.966,
+        "Maximum Latency (ms)": 9.603
+    },
+    "history": [
+        {
+            "timestamp": "2026-12-30T21:41:25.055312+00:00",
+            "server": "sales",
+            "tool": "sales_summary",
+            "status": "SUCCESS",
+            "latency_ms": 7.622
+        },
+        {
+            "timestamp": "2026-12-30T21:41:25.062156+00:00",
+            "server": "sales",
+            "tool": "top_products",
+            "status": "SUCCESS",
+            "latency_ms": 6.498
+        },
+        {
+            "timestamp": "2026-12-30T21:41:25.068406+00:00",
+            "server": "sales",
+            "tool": "monthly_revenue",
+            "status": "SUCCESS",
+            "latency_ms": 5.966
+        },
+        {
+            "timestamp": "2026-12-30T21:41:25.077093+00:00",
+            "server": "sales",
+            "tool": "regional_sales",
+            "status": "SUCCESS",
+            "latency_ms": 8.229
+        },
+        {
+            "timestamp": "2026-12-30T21:41:25.084611+00:00",
+            "server": "sales",
+            "tool": "category_performance",
+            "status": "SUCCESS",
+            "latency_ms": 7.227
+        },
+        {
+            "timestamp": "2026-12-30T21:41:25.093272+00:00",
+            "server": "sales",
+            "tool": "top_customers",
+            "status": "SUCCESS",
+            "latency_ms": 8.394
+        },
+        {
+            "timestamp": "2026-12-30T21:41:25.100483+00:00",
+            "server": "sales",
+            "tool": "sales_by_region",
+            "status": "SUCCESS",
+            "latency_ms": 6.843
+        },
+        {
+            "timestamp": "2026-12-30T21:41:25.108858+00:00",
+            "server": "sales",
+            "tool": "sales_by_region",
+            "status": "SUCCESS",
+            "latency_ms": 7.9
+        },
+        {
+            "timestamp": "2026-12-30T21:41:25.119295+00:00",
+            "server": "restaurant",
+            "tool": "get_restaurant_info",
+            "status": "SUCCESS",
+            "latency_ms": 9.603
+        }
+    ]
+}

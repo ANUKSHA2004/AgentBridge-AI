@@ -1,0 +1,37 @@
+{
+    "metrics": {
+        "Connected Servers": 2,
+        "Available Tools": 10,
+        "Total Requests": 3,
+        "Successful Requests": 3,
+        "Failed Requests": 0,
+        "Success Rate (%)": 100.0,
+        "Average Latency (ms)": 8.118,
+        "P95 Latency (ms)": 9.595,
+        "Minimum Latency (ms)": 6.218,
+        "Maximum Latency (ms)": 9.595
+    },
+    "history": [
+        {
+            "timestamp": "2026-12-30T21:55:14.805141+00:00",
+            "server": "sales",
+            "tool": "sales_summary",
+            "status": "SUCCESS",
+            "latency_ms": 9.595
+        },
+        {
+            "timestamp": "2026-12-30T21:55:14.811389+00:00",
+            "server": "sales",
+            "tool": "top_products",
+            "status": "SUCCESS",
+            "latency_ms": 6.218
+        },
+        {
+            "timestamp": "2026-12-30T21:55:14.820065+00:00",
+            "server": "restaurant",
+            "tool": "get_restaurant_info",
+            "status": "SUCCESS",
+            "latency_ms": 8.542
+        }
+    ]
+}

@@ -1,0 +1,143 @@
+{
+  "total_routing_tests": 10,
+  "passed": 10,
+  "failed": 0,
+  "routing_test_pass_rate": 100.0,
+  "live_tool_calls": 5,
+  "results": [
+    {
+      "query": "What is our total revenue?",
+      "decision": {
+        "server": "sales",
+        "tool": "sales_summary",
+        "arguments": {},
+        "reason": "Sales analytics requested",
+        "matched": true
+      },
+      "passed": true
+    },
+    {
+      "query": "Show top 3 products",
+      "decision": {
+        "server": "sales",
+        "tool": "top_products",
+        "arguments": {
+          "limit": 3
+        },
+        "reason": "Product ranking requested",
+        "matched": true
+      },
+      "passed": true
+    },
+    {
+      "query": "Find a romantic restaurant",
+      "decision": {
+        "server": "restaurant",
+        "tool": "recommend_by_vibe",
+        "arguments": {
+          "vibe": "romantic"
+        },
+        "reason": "Detected atmosphere preference: romantic",
+        "matched": true
+      },
+      "passed": true
+    },
+    {
+      "query": "Get details of The Gilded Artichoke",
+      "decision": {
+        "server": "restaurant",
+        "tool": "get_restaurant_info",
+        "arguments": {
+          "restaurant_name": "The Gilded Artichoke"
+        },
+        "reason": "Restaurant information requested",
+        "matched": true
+      },
+      "passed": true
+    },
+    {
+      "query": "Show reviews for The Gilded Artichoke",
+      "decision": {
+        "server": "restaurant",
+        "tool": "get_review",
+        "arguments": {
+          "restaurant_name": "The Gilded Artichoke"
+        },
+        "reason": "Restaurant review requested",
+        "matched": true
+      },
+      "passed": true
+    },
+    {
+      "query": "Show sales summary",
+      "decision": {
+        "server": "sales",
+        "tool": "sales_summary",
+        "arguments": {},
+        "reason": "Sales analytics requested",
+        "matched": true
+      },
+      "passed": true
+    },
+    {
+      "query": "List top 2 products",
+      "decision": {
+        "server": "sales",
+        "tool": "top_products",
+        "arguments": {
+          "limit": 2
+        },
+        "reason": "Product ranking requested",
+        "matched": true
+      },
+      "passed": true
+    },
+    {
+      "query": "Find a cozy restaurant",
+      "decision": {
+        "server": "restaurant",
+        "tool": "recommend_by_vibe",
+        "arguments": {
+          "vibe": "cozy"
+        },
+        "reason": "Detected atmosphere preference: cozy",
+        "matched": true
+      },
+      "passed": true
+    },
+    {
+      "query": "What is the weather today?",
+      "decision": {
+        "server": null,
+        "tool": null,
+        "arguments": {},
+        "reason": "Please specify a sales or restaurant request.",
+        "matched": false
+      },
+      "passed": true
+    },
+    {
+      "query": "Show top 100 products",
+      "decision": {
+        "server": null,
+        "tool": null,
+        "arguments": {},
+        "reason": "Product limit must be between 1 and 20",
+        "matched": false
+      },
+      "passed": true
+    }
+  ],
+  "performance": {
+    "Connected Servers": 2,
+    "Available Tools": 5,
+    "Total Requests": 5,
+    "Successful Requests": 5,
+    "Failed Requests": 0,
+    "Success Rate (%)": 100.0,
+    "Average Latency (ms)": 6.53,
+    "P95 Latency (ms)": 8.133,
+    "Minimum Latency (ms)": 4.271,
+    "Maximum Latency (ms)": 8.133
+  }
+}

@@ -1,0 +1,44 @@
+{
+    "metrics": {
+        "Connected Servers": 2,
+        "Available Tools": 10,
+        "Total Requests": 4,
+        "Successful Requests": 4,
+        "Failed Requests": 0,
+        "Success Rate (%)": 100.0,
+        "Average Latency (ms)": 7.713,
+        "P95 Latency (ms)": 9.965,
+        "Minimum Latency (ms)": 6.288,
+        "Maximum Latency (ms)": 9.965
+    },
+    "history": [
+        {
+            "timestamp": "2026-12-30T21:48:50.144113+00:00",
+            "server": "sales",
+            "tool": "sales_summary",
+            "status": "SUCCESS",
+            "latency_ms": 9.965
+        },
+        {
+            "timestamp": "2026-12-30T21:48:50.152028+00:00",
+            "server": "sales",
+            "tool": "top_products",
+            "status": "SUCCESS",
+            "latency_ms": 7.846
+        },
+        {
+            "timestamp": "2026-12-30T21:48:50.158823+00:00",
+            "server": "sales",
+            "tool": "regional_sales",
+            "status": "SUCCESS",
+            "latency_ms": 6.754
+        },
+        {
+            "timestamp": "2026-12-30T21:48:50.165148+00:00",
+            "server": "sales",
+            "tool": "monthly_revenue",
+            "status": "SUCCESS",
+            "latency_ms": 6.288
+        }
+    ]
+}
